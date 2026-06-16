@@ -1,0 +1,6 @@
+aegismed_transform:
+  outputs:
+    dev:
+      type: duckdb
+      path: '../data/aegis.db' # Step backward out of the dbt folder to target the database file
+  target: dev

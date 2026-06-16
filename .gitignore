@@ -1,0 +1,8 @@
+venv/
+data/
+*.db
+aegismed_transform/dbt_packages/
+aegismed_transform/target/
+aegismed_transform/logs/
+__pycache__/
+.env

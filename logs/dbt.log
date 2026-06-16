@@ -1,0 +1,28 @@
+[0m21:25:06.990638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD8BC57810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD8BBB06D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD8CC8FC90>]}
+
+
+============================== 21:25:06.996641 | 0e35ca50-3695-454e-ae24-0e4689d9b43a ==============================
+[0m21:25:06.996641 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:25:06.998629 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\alaan\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init aegismed_transform', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:25:07.045432 [debug] [MainThread]: Starter project path: C:\Users\alaan\Desktop\PROJECT\AESIGMED\venv\Lib\site-packages\dbt\include\starter_project
+[0m21:25:07.143029 [info ] [MainThread]: 
+Your new dbt project "aegismed_transform" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:25:07.145034 [info ] [MainThread]: Setting up your profile.
+[0m21:25:13.288198 [debug] [MainThread]: Command `dbt init` succeeded at 21:25:13.288198 after 6.43 seconds
+[0m21:25:13.288198 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD84E556D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD8CCA3E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DD850B1190>]}
+[0m21:25:13.289201 [debug] [MainThread]: Flushing usage events
+[0m21:25:14.525734 [debug] [MainThread]: An error was encountered while trying to flush usage events
