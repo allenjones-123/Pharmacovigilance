@@ -1,0 +1,42 @@
+name: AegisMed Continuous Integration
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  pipeline-quality-audit:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code Repository
+      uses: actions/checkout@v4
+
+    - name: Set Up Python 3.11 Runtime
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+        cache: 'pip'
+
+    - name: Install System Dependencies
+      run: |
+        python -m pip install --upgrade pip
+        # Generate a requirements file on the fly if not explicitly committed
+        pip install requests duckdb pydantic openai streamlit dbt-core dbt-duckdb
+
+    - name: Validate dbt Manifest & Compilation
+      run: |
+        cd aegismed_transform
+        dbt parse --profiles-dir .
+        dbt compile --profiles-dir .
+      env:
+        DBT_PROFILES_DIR: .
+
+    - name: Execute LLMOps Performance Evaluation
+      run: |
+        python eval_llm.py
+      env:
+        # Securely pass your API key to the runner via GitHub Repository Secrets
+        GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}

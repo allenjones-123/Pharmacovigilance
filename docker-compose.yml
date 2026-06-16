@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  aegismed-suite:
+    build: .
+    container_name: aegismed_production_stack
+    ports:
+      - "8501:8501"
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    volumes:
+      # Mounts your data directory so your DuckDB analytical files stay persistent on your machine
+      - ./data:/app/data
